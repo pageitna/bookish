@@ -1,2 +1,2 @@
-# books
+# bookish
 read and sell your story
